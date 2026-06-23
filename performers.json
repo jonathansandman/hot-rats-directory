@@ -18,14 +18,12 @@
         "url": "https://instagram.com/The_dumb_belle17"
       }
     ],
-    "contactRaw": "Instagram · thedumbbelleburlesque@gmail.com",
-    "emails": [
-      "thedumbbelleburlesque@gmail.com"
-    ],
-    "phones": [],
     "media": [],
     "image": "dumb-belle.jpg",
-    "imageNote": null
+    "imageNote": null,
+    "emails": [],
+    "phones": [],
+    "contactRaw": ""
   },
   {
     "id": "miss-cherry-buns",
@@ -46,11 +44,6 @@
         "url": "https://instagram.com/misscherrybuns"
       }
     ],
-    "contactRaw": "Instagram · misscherrybuns@gmail.com",
-    "emails": [
-      "misscherrybuns@gmail.com"
-    ],
-    "phones": [],
     "media": [
       {
         "text": "Cheers (comedy, pairs well with other acts)",
@@ -66,7 +59,10 @@
       }
     ],
     "image": "cherry-buns.jpg",
-    "imageNote": null
+    "imageNote": null,
+    "emails": [],
+    "phones": [],
+    "contactRaw": ""
   },
   {
     "id": "becca-harper-lorenzo-razzi",
@@ -87,11 +83,6 @@
         "url": "https://instagram.com/beccaharperishere"
       }
     ],
-    "contactRaw": "Email · beccaharperishere@gmail.com",
-    "emails": [
-      "beccaharperishere@gmail.com"
-    ],
-    "phones": [],
     "media": [
       {
         "text": "Prop comedy set (WeTransfer — may have expired)",
@@ -99,7 +90,10 @@
       }
     ],
     "image": null,
-    "imageNote": "not sourced — personal IG (@beccaharperishere) has only casual snaps, no drag/Lorenzo Razzi performance shot; WeTransfer promo link likely expired. Needs manual asset."
+    "imageNote": "not sourced — personal IG (@beccaharperishere) has only casual snaps, no drag/Lorenzo Razzi performance shot; WeTransfer promo link likely expired. Needs manual asset.",
+    "emails": [],
+    "phones": [],
+    "contactRaw": ""
   },
   {
     "id": "nefarious-devile",
@@ -120,9 +114,6 @@
         "url": "https://instagram.com/thendv_official"
       }
     ],
-    "contactRaw": "Instagram",
-    "emails": [],
-    "phones": [],
     "media": [
       {
         "text": "2026 promo reel (Drive)",
@@ -130,7 +121,10 @@
       }
     ],
     "image": "nefarious-devile.jpg",
-    "imageNote": null
+    "imageNote": null,
+    "emails": [],
+    "phones": [],
+    "contactRaw": ""
   },
   {
     "id": "big-jay",
@@ -155,13 +149,6 @@
         "url": "https://iotapresents.com"
       }
     ],
-    "contactRaw": "Email preferred but Instagram better · eventsiota@gmail.com · 07940 089412",
-    "emails": [
-      "eventsiota@gmail.com"
-    ],
-    "phones": [
-      "07940 089412"
-    ],
     "media": [
       {
         "text": "Promo images (Drive)",
@@ -169,7 +156,10 @@
       }
     ],
     "image": "big-jay.jpg",
-    "imageNote": null
+    "imageNote": null,
+    "emails": [],
+    "phones": [],
+    "contactRaw": ""
   },
   {
     "id": "richard-taylor",
@@ -190,14 +180,12 @@
         "url": "https://www.youtube.com/@richardtaylor701"
       }
     ],
-    "contactRaw": "Email · rjt1970@hotmail.com",
-    "emails": [
-      "rjt1970@hotmail.com"
-    ],
-    "phones": [],
     "media": [],
     "image": "richard-taylor.jpg",
-    "imageNote": null
+    "imageNote": null,
+    "emails": [],
+    "phones": [],
+    "contactRaw": ""
   },
   {
     "id": "chi",
@@ -218,11 +206,6 @@
         "url": "https://instagram.com/chi_o_comedy"
       }
     ],
-    "contactRaw": "Email · ermadake@gmail.com",
-    "emails": [
-      "ermadake@gmail.com"
-    ],
-    "phones": [],
     "media": [
       {
         "text": "https://drive.google.com/file/d/1JP4oEJ4J7TyDeYjn25PPZ_D9yfXXy8Uy/view",
@@ -230,7 +213,10 @@
       }
     ],
     "image": "chi.jpg",
-    "imageNote": null
+    "imageNote": null,
+    "emails": [],
+    "phones": [],
+    "contactRaw": ""
   },
   {
     "id": "mady-luce",
@@ -246,11 +232,6 @@
     "accessibility": null,
     "schedulingFlag": false,
     "socials": [],
-    "contactRaw": "Email · madisonluce1@gmail.com",
-    "emails": [
-      "madisonluce1@gmail.com"
-    ],
-    "phones": [],
     "media": [
       {
         "text": "https://youtu.be/ZMQSOZ0vyMM",
@@ -258,7 +239,10 @@
       }
     ],
     "image": "mady-luce.jpg",
-    "imageNote": null
+    "imageNote": null,
+    "emails": [],
+    "phones": [],
+    "contactRaw": ""
   },
   {
     "id": "jess-gonz-lez-a-k-a-jess-the-mess",
@@ -279,14 +263,12 @@
         "url": "https://instagram.com/jessthemesscomedy"
       }
     ],
-    "contactRaw": "Email · jess.gonzalez@hotmail.com",
-    "emails": [
-      "jess.gonzalez@hotmail.com"
-    ],
-    "phones": [],
     "media": [],
     "image": "jess-gonzalez.jpg",
-    "imageNote": null
+    "imageNote": null,
+    "emails": [],
+    "phones": [],
+    "contactRaw": ""
   },
   {
     "id": "foo",
@@ -307,14 +289,12 @@
         "url": "https://instagram.com/foo_comedy"
       }
     ],
-    "contactRaw": "Instagram · fuaadcoovadia@gmail.com",
-    "emails": [
-      "fuaadcoovadia@gmail.com"
-    ],
-    "phones": [],
     "media": [],
     "image": "foo.jpg",
-    "imageNote": null
+    "imageNote": null,
+    "emails": [],
+    "phones": [],
+    "contactRaw": ""
   },
   {
     "id": "bex-turner",
@@ -339,13 +319,6 @@
         "url": "https://www.rebekkaturnercomedy.com/"
       }
     ],
-    "contactRaw": "Email · rebekka.turner@btinternet.com · 07849 664666",
-    "emails": [
-      "rebekka.turner@btinternet.com"
-    ],
-    "phones": [
-      "07849 664666"
-    ],
     "media": [
       {
         "text": "Hi-res promo pics (Drive)",
@@ -357,7 +330,10 @@
       }
     ],
     "image": "bex-turner.jpg",
-    "imageNote": null
+    "imageNote": null,
+    "emails": [],
+    "phones": [],
+    "contactRaw": ""
   },
   {
     "id": "august-richards",
@@ -378,14 +354,12 @@
         "url": "https://instagram.com/wannawatchcanofworms"
       }
     ],
-    "contactRaw": "Email · richardsaugust021@gmail.com",
-    "emails": [
-      "richardsaugust021@gmail.com"
-    ],
-    "phones": [],
     "media": [],
     "image": "august-richards.jpg",
-    "imageNote": null
+    "imageNote": null,
+    "emails": [],
+    "phones": [],
+    "contactRaw": ""
   },
   {
     "id": "sof-a-marlasca-aparicio",
@@ -401,14 +375,12 @@
     "accessibility": null,
     "schedulingFlag": false,
     "socials": [],
-    "contactRaw": "Instagram · sofia.marlasca23@gmail.com",
-    "emails": [
-      "sofia.marlasca23@gmail.com"
-    ],
-    "phones": [],
     "media": [],
     "image": null,
-    "imageNote": "no asset submitted — flagged."
+    "imageNote": "no asset submitted — flagged.",
+    "emails": [],
+    "phones": [],
+    "contactRaw": ""
   },
   {
     "id": "henry-whaley",
@@ -429,13 +401,6 @@
         "url": "https://instagram.com/hfwhaley"
       }
     ],
-    "contactRaw": "Instagram · henry.whaley@yahoo.co.uk · 07818 040015",
-    "emails": [
-      "henry.whaley@yahoo.co.uk"
-    ],
-    "phones": [
-      "07818 040015"
-    ],
     "media": [
       {
         "text": "Pics (Drive)",
@@ -443,7 +408,10 @@
       }
     ],
     "image": "henry-whaley.jpg",
-    "imageNote": null
+    "imageNote": null,
+    "emails": [],
+    "phones": [],
+    "contactRaw": ""
   },
   {
     "id": "j-henry",
@@ -464,14 +432,12 @@
         "url": "https://instagram.com/theoneandonlyjhenry"
       }
     ],
-    "contactRaw": "Instagram · theoneandonlyjhenry@gmail.com",
-    "emails": [
-      "theoneandonlyjhenry@gmail.com"
-    ],
-    "phones": [],
     "media": [],
     "image": "j-henry.jpg",
-    "imageNote": null
+    "imageNote": null,
+    "emails": [],
+    "phones": [],
+    "contactRaw": ""
   },
   {
     "id": "kate-and-foo",
@@ -496,13 +462,11 @@
         "url": "https://instagram.com/katepinchuk"
       }
     ],
-    "contactRaw": "Email · fuaadcoovadia@gmail.com",
-    "emails": [
-      "fuaadcoovadia@gmail.com"
-    ],
-    "phones": [],
     "media": [],
     "image": "foo.jpg",
-    "imageNote": null
+    "imageNote": null,
+    "emails": [],
+    "phones": [],
+    "contactRaw": ""
   }
 ]

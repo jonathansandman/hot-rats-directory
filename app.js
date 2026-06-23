@@ -139,11 +139,11 @@ function openSheet(p) {
     ${row("Tech / venue", p.tech)}
     ${row("Accessibility", p.accessibility)}
     ${p.media.length ? `<div class="py-2.5 border-t border-white/5"><div class="text-muted text-xs uppercase tracking-wide mb-1">Video / links</div>${linkList(p.media)}</div>` : ""}
-    <div class="py-2.5 border-t border-white/5">
+    ${p.contactRaw ? `<div class="py-2.5 border-t border-white/5">
       <div class="text-muted text-xs uppercase tracking-wide mb-1">Contact</div>
-      <div class="text-sm text-white/90">${p.contactRaw || "—"}</div>
+      <div class="text-sm text-white/90">${p.contactRaw}</div>
       ${contactCopy}
-    </div>`;
+    </div>` : ""}`;
 
   $("#sheetWrap").classList.remove("hidden");
   document.body.style.overflow = "hidden";

@@ -16,7 +16,11 @@ ATTACH = VAULT / "attachments"
 
 ROOT = Path(__file__).resolve().parent
 IMG_OUT = ROOT / "images"
-JSON_OUT = ROOT / "performers.json"
+JSON_OUT = ROOT / "performers.json"          # public-safe — shipped to the site / committed
+PRIV_OUT = ROOT / "performers.private.json"  # full contacts — gitignored, local booking use
+
+# fields removed from the public site (third-party PII)
+PRIVATE_FIELDS = ("emails", "phones", "contactRaw")
 
 MD_LINK = re.compile(r"\[([^\]]+)\]\((https?://[^)]+)\)")
 BARE_URL = re.compile(r"(https?://[^\s)]+)")
@@ -182,10 +186,21 @@ def copy_images(performers):
     return copied
 
 
+def public_view(performers):
+    out = []
+    for p in performers:
+        q = {k: v for k, v in p.items() if k not in PRIVATE_FIELDS}
+        q["emails"], q["phones"], q["contactRaw"] = [], [], ""  # keep shape, drop data
+        out.append(q)
+    return out
+
+
 def main():
     performers = parse()
     copied = copy_images(performers)
-    JSON_OUT.write_text(json.dumps(performers, indent=2, ensure_ascii=False), encoding="utf-8")
+    # full version (gitignored) for local/booking use; public-safe version ships
+    PRIV_OUT.write_text(json.dumps(performers, indent=2, ensure_ascii=False), encoding="utf-8")
+    JSON_OUT.write_text(json.dumps(public_view(performers), indent=2, ensure_ascii=False), encoding="utf-8")
     cats = sorted({p["category"] for p in performers})
     locs = sorted({p["location"] for p in performers if p["location"]})
     print(f"performers: {len(performers)} | images copied: {copied}")
