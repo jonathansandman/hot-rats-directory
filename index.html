@@ -71,7 +71,12 @@ tailwind.config = {
       </div>
       <select id="location" class="tap bg-panel border border-white/10 rounded-xl px-3 py-2.5 text-sm max-w-[42%] focus:outline-none focus:border-rouge/70"></select>
     </div>
-    <div id="chips" class="flex gap-2 overflow-x-auto no-scrollbar -mx-1 px-1 pb-0.5"></div>
+    <div class="flex gap-2 items-center">
+      <button id="alumniToggle" aria-pressed="false"
+        class="shrink-0 tap px-3 rounded-full text-sm whitespace-nowrap border border-gold/40 bg-panel text-gold/90 transition">★ Alumni</button>
+      <div class="w-px h-6 bg-white/10 shrink-0"></div>
+      <div id="chips" class="flex gap-2 overflow-x-auto no-scrollbar -mx-1 px-1 pb-0.5"></div>
+    </div>
   </div>
 </div>
 

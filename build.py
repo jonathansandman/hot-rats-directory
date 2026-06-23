@@ -12,6 +12,7 @@ from pathlib import Path
 
 VAULT = Path("/Users/jon/Documents/Obsidian/vault/Hot Rats")
 ROSTER = VAULT / "Hot Rats - Performer Roster.md"
+ALUMNI = VAULT / "Hot Rats - Past Performers Log.md"
 ATTACH = VAULT / "attachments"
 
 ROOT = Path(__file__).resolve().parent
@@ -38,6 +39,27 @@ def links_in(text):
 
 def slug(name):
     return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+
+
+def norm_name(name):
+    """Loose key for matching across roster and alumni log (lowercase, no punctuation)."""
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", name.lower())).strip()
+
+
+def alumni_names():
+    """First column of the markdown table in the past-performers log -> normalised name set."""
+    if not ALUMNI.exists():
+        return set()
+    names = set()
+    for ln in ALUMNI.read_text(encoding="utf-8").splitlines():
+        if not ln.lstrip().startswith("|"):
+            continue
+        cells = [c.strip() for c in ln.strip().strip("|").split("|")]
+        first = cells[0] if cells else ""
+        if not first or first.lower() in ("name", "") or set(first) <= set("-: "):
+            continue
+        names.add(norm_name(first))
+    return names
 
 
 def parse():
@@ -77,6 +99,7 @@ def parse():
 
     flush()
 
+    alset = alumni_names()
     cleaned = []
     for p in performers:
         block = p.pop("_block", "")
@@ -134,6 +157,7 @@ def parse():
             "name": p["name"],
             "pronouns": p["pronouns"],
             "category": p["category"],
+            "performedBefore": norm_name(p["name"]) in alset,
             "actType": act_type,
             "duration": duration,
             "based": fields.get("based", ""),
@@ -203,7 +227,9 @@ def main():
     JSON_OUT.write_text(json.dumps(public_view(performers), indent=2, ensure_ascii=False), encoding="utf-8")
     cats = sorted({p["category"] for p in performers})
     locs = sorted({p["location"] for p in performers if p["location"]})
+    alums = [p["name"] for p in performers if p["performedBefore"]]
     print(f"performers: {len(performers)} | images copied: {copied}")
+    print(f"performed-before: {len(alums)} -> {', '.join(alums) or '(none)'}")
     print(f"categories: {', '.join(cats)}")
     print(f"locations:  {', '.join(locs)}")
     missing = [p["name"] for p in performers if not p["image"]]

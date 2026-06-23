@@ -1,6 +1,6 @@
 "use strict";
 
-const state = { q: "", cat: "All", loc: "All" };
+const state = { q: "", cat: "All", loc: "All", alumniOnly: false };
 let PERFORMERS = [];
 
 const $ = (s) => document.querySelector(s);
@@ -48,6 +48,8 @@ function card(p) {
 
   const flag = p.schedulingFlag
     ? `<span class="absolute top-2 left-2 bg-rouge text-white text-[10px] font-semibold px-2 py-1 rounded-full shadow">⚠ Don't book first</span>` : "";
+  const alum = p.performedBefore
+    ? `<span class="absolute top-2 ${p.schedulingFlag ? "right-2" : "left-2"} bg-gold text-ink text-[10px] font-bold px-2 py-1 rounded-full shadow">★ ALUM</span>` : "";
 
   const ig = instaOf(p), vid = videoOf(p), web = webOf(p);
   const mail = p.emails[0] ? `mailto:${p.emails[0]}` : null;
@@ -55,7 +57,7 @@ function card(p) {
   c.innerHTML = `
     <div class="relative">
       ${avatar(p)}
-      ${flag}
+      ${flag}${alum}
       <div class="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-panel to-transparent"></div>
       <span class="absolute bottom-2 right-2 bg-ink/80 text-gold text-[11px] font-medium px-2 py-1 rounded-full">${p.duration || "flexible"}</span>
     </div>
@@ -126,6 +128,7 @@ function openSheet(p) {
     </div>
 
     <div class="flex flex-wrap gap-2 my-3">
+      ${p.performedBefore ? `<span class="bg-gold text-ink text-xs font-bold px-2.5 py-1 rounded-full">★ Hot Rats alum</span>` : ""}
       <span class="bg-panel2 text-gold text-xs px-2.5 py-1 rounded-full">${p.actType}</span>
       <span class="bg-panel2 text-white/80 text-xs px-2.5 py-1 rounded-full">${p.duration || "flexible"}</span>
     </div>
@@ -165,6 +168,7 @@ window.copyText = (t) => navigator.clipboard?.writeText(t);
 function apply() {
   const q = state.q.trim().toLowerCase();
   const list = PERFORMERS.filter((p) => {
+    if (state.alumniOnly && !p.performedBefore) return false;
     if (state.cat !== "All" && p.category !== state.cat) return false;
     if (state.loc !== "All" && p.location !== state.loc) return false;
     if (q) {
@@ -210,6 +214,14 @@ function paintChips() {
 // ---- init ------------------------------------------------------------------
 async function init() {
   $("#search").addEventListener("input", (e) => { state.q = e.target.value; apply(); });
+  const at = $("#alumniToggle");
+  at.addEventListener("click", () => {
+    state.alumniOnly = !state.alumniOnly;
+    at.setAttribute("aria-pressed", String(state.alumniOnly));
+    at.className = "shrink-0 tap px-3 rounded-full text-sm whitespace-nowrap border transition " +
+      (state.alumniOnly ? "bg-gold border-gold text-ink font-bold" : "border-gold/40 bg-panel text-gold/90");
+    apply();
+  });
   $("#scrim").addEventListener("click", closeSheet);
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeSheet(); });
 
