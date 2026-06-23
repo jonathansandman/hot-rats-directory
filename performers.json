@@ -1,0 +1,508 @@
+[
+  {
+    "id": "the-dumb-belle",
+    "name": "The Dumb Belle",
+    "pronouns": "she/her",
+    "category": "Burlesque",
+    "actType": "Burlesque",
+    "duration": "5–10 minutes",
+    "based": "Oxfordshire",
+    "location": "Oxfordshire",
+    "bio": "Plus-sized Neo burlesque performer, predominantly comedy-based but wide variety of styles and able to adapt acts to fit themes.",
+    "tech": "Backing track played (will provide file)",
+    "accessibility": null,
+    "schedulingFlag": false,
+    "socials": [
+      {
+        "text": "@The_dumb_belle17",
+        "url": "https://instagram.com/The_dumb_belle17"
+      }
+    ],
+    "contactRaw": "Instagram · thedumbbelleburlesque@gmail.com",
+    "emails": [
+      "thedumbbelleburlesque@gmail.com"
+    ],
+    "phones": [],
+    "media": [],
+    "image": "dumb-belle.jpg",
+    "imageNote": null
+  },
+  {
+    "id": "miss-cherry-buns",
+    "name": "Miss Cherry Buns",
+    "pronouns": "she/her",
+    "category": "Burlesque",
+    "actType": "Burlesque",
+    "duration": "5 minutes or less",
+    "based": "Abingdon",
+    "location": "Abingdon",
+    "bio": "Founding member and choreographer of Cream Tease burlesque troupe (Oxfordshire). A confectionary queen of musical theatre and Hollywood glamour — a leggy showgirl mixing camp musical theatre and showgirl elegance. Range of burlesque acts available.",
+    "tech": "Backing track played (will provide file)",
+    "accessibility": null,
+    "schedulingFlag": false,
+    "socials": [
+      {
+        "text": "@misscherrybuns",
+        "url": "https://instagram.com/misscherrybuns"
+      }
+    ],
+    "contactRaw": "Instagram · misscherrybuns@gmail.com",
+    "emails": [
+      "misscherrybuns@gmail.com"
+    ],
+    "phones": [],
+    "media": [
+      {
+        "text": "Cheers (comedy, pairs well with other acts)",
+        "url": "https://youtu.be/wrpj5L2c2X0"
+      },
+      {
+        "text": "I'm Gone (classic with a rock edge)",
+        "url": "https://youtu.be/DvcrG2YOPN8"
+      },
+      {
+        "text": "Be Prepared / Lion King (comedy)",
+        "url": "https://youtu.be/2VKxqNAHVT4"
+      }
+    ],
+    "image": "cherry-buns.jpg",
+    "imageNote": null
+  },
+  {
+    "id": "becca-harper-lorenzo-razzi",
+    "name": "Becca Harper / Lorenzo Razzi",
+    "pronouns": "any",
+    "category": "Drag",
+    "actType": "Drag & clown",
+    "duration": "5–10 minutes",
+    "based": "Oxford & London",
+    "location": "Oxford & London",
+    "bio": "Lorenzo Razzi — a legend of the 90s celebrity photography scene, complete with eyeliner moustache and overconfident persona. Comedy \"lecture\" devolving into clowny chaos and prop comedy (e.g. a Valentine's set teaching good dating-profile pics). Also has classic drag bits — live singing / lip-sync. Starring in Oxford's Next Hot Spud Season 3.",
+    "tech": "Microphone (vocal); perhaps a track played (will provide file)",
+    "accessibility": null,
+    "schedulingFlag": false,
+    "socials": [
+      {
+        "text": "@beccaharperishere",
+        "url": "https://instagram.com/beccaharperishere"
+      }
+    ],
+    "contactRaw": "Email · beccaharperishere@gmail.com",
+    "emails": [
+      "beccaharperishere@gmail.com"
+    ],
+    "phones": [],
+    "media": [
+      {
+        "text": "Prop comedy set (WeTransfer — may have expired)",
+        "url": "https://we.tl/t-TiZYKLMiU8"
+      }
+    ],
+    "image": null,
+    "imageNote": "not sourced — personal IG (@beccaharperishere) has only casual snaps, no drag/Lorenzo Razzi performance shot; WeTransfer promo link likely expired. Needs manual asset."
+  },
+  {
+    "id": "nefarious-devile",
+    "name": "Nefarious DeVile",
+    "pronouns": "any / he-him out of drag",
+    "category": "Drag",
+    "actType": "Drag performance",
+    "duration": "flexible / can adapt",
+    "based": "Grantham, Lincolnshire (travels the UK regularly)",
+    "location": "Grantham",
+    "bio": "\"The dynastic diva of slaytanic tales.\" Signature NDV storytelling numbers — historical, mythical or cartoon-based, silly and fun. Can also do serious awareness-raising / Pride storytelling numbers, or a tight lip-sync under 5 minutes.",
+    "tech": "Backing track played (will provide file); stage space; specific lighting — but \"nothing crazy\", can adjust to space; only essential is equipment to play the track.",
+    "accessibility": "Autistic, BPD, dyspraxia (can be clumsy) — independent and professional. **Important:** has stage fright; going *first* is very hard (risk of panic attacks / physical sickness). Watching others perform first helps. Will perform professionally but wants bookers aware of the risk. **→ Do not schedule first on the bill.**",
+    "schedulingFlag": true,
+    "socials": [
+      {
+        "text": "@thendv_official",
+        "url": "https://instagram.com/thendv_official"
+      }
+    ],
+    "contactRaw": "Instagram",
+    "emails": [],
+    "phones": [],
+    "media": [
+      {
+        "text": "2026 promo reel (Drive)",
+        "url": "https://drive.google.com/file/d/1KvXpCLtLCuj46BOT_FtzGOc096LqWDuf/view"
+      }
+    ],
+    "image": "nefarious-devile.jpg",
+    "imageNote": null
+  },
+  {
+    "id": "big-jay",
+    "name": "Big Jay",
+    "pronouns": "they/them",
+    "category": "Drag",
+    "actType": "Drag performance",
+    "duration": "flexible / can adapt",
+    "based": "Reading, UK",
+    "location": "Reading",
+    "bio": "Variety of acts — \"the drag monarch\", a non-binary person of colour putting the *er* in gender expression. Repertoire: *Drag TV License Inspector* (10-min lip-sync + live singing); *Slaytan the Drag Devil* (up to 30 min — live singing, burlesque, audience games, old-school Americana jazz); *Blues Brothers* drag-king tribute (live singing); *Patriotica the Queen* (in development — political, punk-inspired live singing).",
+    "tech": "Microphone (vocal); backing track played (will provide file)",
+    "accessibility": "Step-free access; somewhere to get ready at venue",
+    "schedulingFlag": false,
+    "socials": [
+      {
+        "text": "@bigjaydrag",
+        "url": "https://instagram.com/bigjaydrag"
+      },
+      {
+        "text": "iotapresents.com",
+        "url": "https://iotapresents.com"
+      }
+    ],
+    "contactRaw": "Email preferred but Instagram better · eventsiota@gmail.com · 07940 089412",
+    "emails": [
+      "eventsiota@gmail.com"
+    ],
+    "phones": [
+      "07940 089412"
+    ],
+    "media": [
+      {
+        "text": "Promo images (Drive)",
+        "url": "https://drive.google.com/drive/folders/1RckeWx-h6IfpCVgxQnT3po_mahxryKBk"
+      }
+    ],
+    "image": "big-jay.jpg",
+    "imageNote": null
+  },
+  {
+    "id": "richard-taylor",
+    "name": "Richard Taylor",
+    "pronouns": "he/him",
+    "category": "Comedy",
+    "actType": "Comedian",
+    "duration": "10–15 minutes",
+    "based": "Witney, Oxfordshire",
+    "location": "Witney",
+    "bio": "A hybrid of alternative / surreal / non-sequitur comedy.",
+    "tech": "Microphone (vocal)",
+    "accessibility": null,
+    "schedulingFlag": false,
+    "socials": [
+      {
+        "text": "@richardtaylor701",
+        "url": "https://www.youtube.com/@richardtaylor701"
+      }
+    ],
+    "contactRaw": "Email · rjt1970@hotmail.com",
+    "emails": [
+      "rjt1970@hotmail.com"
+    ],
+    "phones": [],
+    "media": [],
+    "image": "richard-taylor.jpg",
+    "imageNote": null
+  },
+  {
+    "id": "chi",
+    "name": "Chi",
+    "pronouns": "he/him",
+    "category": "Comedy",
+    "actType": "Comedian",
+    "duration": "flexible / can adapt",
+    "based": "Oxford",
+    "location": "Oxford",
+    "bio": "Oxford-based comedian from China. Comedy about observations of cultural difference — childhood, family, work and life in the UK.",
+    "tech": "Microphone (vocal)",
+    "accessibility": null,
+    "schedulingFlag": false,
+    "socials": [
+      {
+        "text": "@chi_o_comedy",
+        "url": "https://instagram.com/chi_o_comedy"
+      }
+    ],
+    "contactRaw": "Email · ermadake@gmail.com",
+    "emails": [
+      "ermadake@gmail.com"
+    ],
+    "phones": [],
+    "media": [
+      {
+        "text": "https://drive.google.com/file/d/1JP4oEJ4J7TyDeYjn25PPZ_D9yfXXy8Uy/view",
+        "url": "https://drive.google.com/file/d/1JP4oEJ4J7TyDeYjn25PPZ_D9yfXXy8Uy/view"
+      }
+    ],
+    "image": "chi.jpg",
+    "imageNote": null
+  },
+  {
+    "id": "mady-luce",
+    "name": "Mady Luce",
+    "pronouns": "she",
+    "category": "Comedy",
+    "actType": "Comedian",
+    "duration": "5–10 minutes",
+    "based": "Bristol",
+    "location": "Bristol",
+    "bio": "New comedian. Mostly observational humour and stories from life — current set focuses on moving to Bristol and finding a girlfriend. Roughly PG-13. ~2 minutes extra material beyond the linked video.",
+    "tech": "Microphone (vocal); small stage space",
+    "accessibility": null,
+    "schedulingFlag": false,
+    "socials": [],
+    "contactRaw": "Email · madisonluce1@gmail.com",
+    "emails": [
+      "madisonluce1@gmail.com"
+    ],
+    "phones": [],
+    "media": [
+      {
+        "text": "https://youtu.be/ZMQSOZ0vyMM",
+        "url": "https://youtu.be/ZMQSOZ0vyMM"
+      }
+    ],
+    "image": "mady-luce.jpg",
+    "imageNote": null
+  },
+  {
+    "id": "jess-gonz-lez-a-k-a-jess-the-mess",
+    "name": "Jess González — a.k.a. Jess \"The Mess\"",
+    "pronouns": "",
+    "category": "Comedy",
+    "actType": "Comedian",
+    "duration": "5–10 minutes",
+    "based": "London",
+    "location": "London",
+    "bio": "Plays the late David Lynch coming back from the dead to direct his afterlife movie.",
+    "tech": "Backing track played (will provide file)",
+    "accessibility": null,
+    "schedulingFlag": false,
+    "socials": [
+      {
+        "text": "@jessthemesscomedy",
+        "url": "https://instagram.com/jessthemesscomedy"
+      }
+    ],
+    "contactRaw": "Email · jess.gonzalez@hotmail.com",
+    "emails": [
+      "jess.gonzalez@hotmail.com"
+    ],
+    "phones": [],
+    "media": [],
+    "image": "jess-gonzalez.jpg",
+    "imageNote": null
+  },
+  {
+    "id": "foo",
+    "name": "Foo",
+    "pronouns": "he/him",
+    "category": "Comedy",
+    "actType": "Comedian",
+    "duration": "flexible / can adapt",
+    "based": "Oxford",
+    "location": "Oxford",
+    "bio": "A familiar Hot Rats name/face. Blends standard basic-ass jokes for chuckles with more out-there material — including comedic characters, as done in the past.",
+    "tech": "Microphone (vocal); backing track played (will provide file)",
+    "accessibility": null,
+    "schedulingFlag": false,
+    "socials": [
+      {
+        "text": "@foo_comedy",
+        "url": "https://instagram.com/foo_comedy"
+      }
+    ],
+    "contactRaw": "Instagram · fuaadcoovadia@gmail.com",
+    "emails": [
+      "fuaadcoovadia@gmail.com"
+    ],
+    "phones": [],
+    "media": [],
+    "image": "foo.jpg",
+    "imageNote": null
+  },
+  {
+    "id": "bex-turner",
+    "name": "Bex Turner",
+    "pronouns": "she/her",
+    "category": "Comedy",
+    "actType": "Comedy / character — quirky, surreal, characterful (not straight stand-up)",
+    "duration": "10–15 minutes (flexible 5/10/15/20+)",
+    "based": "Brighton, East Sussex (willing to travel)",
+    "location": "Brighton",
+    "bio": "High-energy, eccentric, surreal stand-up / character comic. 10+ years, 1,000+ gigs. Promoter of De La Roar (semi-pro/pro gig, De La Warr Pavilion). Festival solo shows: Edinburgh, Leicester, Brighton, Camden, Dundee, Women in Comedy Festival (Manchester) and more. 2018 Quarter-Finalist Leicester Square New Comedian of the Year; 2015 Semi-Finalist Laughing Horse New Act. Press: *\"certainly very funny\"* — Chortle; *\"Fearlessly funny, gorgeously unhinged\"* — Funny Women; *\"League of Gentlemen edge\"* — Extra Topping.",
+    "tech": "Microphone (vocal); otherwise self-sufficient",
+    "accessibility": "Autistic — may ask a lot of questions to confirm details (e.g. travel).",
+    "schedulingFlag": false,
+    "socials": [
+      {
+        "text": "@bexturnercomedy",
+        "url": "https://instagram.com/bexturnercomedy"
+      },
+      {
+        "text": "rebekkaturnercomedy.com",
+        "url": "https://www.rebekkaturnercomedy.com/"
+      }
+    ],
+    "contactRaw": "Email · rebekka.turner@btinternet.com · 07849 664666",
+    "emails": [
+      "rebekka.turner@btinternet.com"
+    ],
+    "phones": [
+      "07849 664666"
+    ],
+    "media": [
+      {
+        "text": "Hi-res promo pics (Drive)",
+        "url": "https://drive.google.com/drive/folders/1_6z4aH_cU5bddIIH0wwibUamouKiTl2w"
+      },
+      {
+        "text": "Stand-up",
+        "url": "https://youtu.be/nAGwanaU3N8"
+      }
+    ],
+    "image": "bex-turner.jpg",
+    "imageNote": null
+  },
+  {
+    "id": "august-richards",
+    "name": "August Richards",
+    "pronouns": "he/him",
+    "category": "Spoken Word",
+    "actType": "Spoken word / poetry",
+    "duration": "flexible / can adapt",
+    "based": "Oxford",
+    "location": "Oxford",
+    "bio": "Poems about crushing on Twin Peaks characters, vampires sick of stereotypes, and the trans experience — with stand-up comedy in between. Often funny, sometimes tender, always passionate.",
+    "tech": "Microphone (vocal)",
+    "accessibility": null,
+    "schedulingFlag": false,
+    "socials": [
+      {
+        "text": "@wannawatchcanofworms",
+        "url": "https://instagram.com/wannawatchcanofworms"
+      }
+    ],
+    "contactRaw": "Email · richardsaugust021@gmail.com",
+    "emails": [
+      "richardsaugust021@gmail.com"
+    ],
+    "phones": [],
+    "media": [],
+    "image": "august-richards.jpg",
+    "imageNote": null
+  },
+  {
+    "id": "sof-a-marlasca-aparicio",
+    "name": "Sofía Marlasca Aparicio",
+    "pronouns": "they/them",
+    "category": "Magic",
+    "actType": "Magic / illusion",
+    "duration": "flexible / can adapt",
+    "based": "Oxford",
+    "location": "Oxford",
+    "bio": "Various kinds of magic, specialised in magic with ropes.",
+    "tech": "Microphone (vocal); backing track played (will provide file)",
+    "accessibility": null,
+    "schedulingFlag": false,
+    "socials": [],
+    "contactRaw": "Instagram · sofia.marlasca23@gmail.com",
+    "emails": [
+      "sofia.marlasca23@gmail.com"
+    ],
+    "phones": [],
+    "media": [],
+    "image": null,
+    "imageNote": "no asset submitted — flagged."
+  },
+  {
+    "id": "henry-whaley",
+    "name": "Henry Whaley",
+    "pronouns": "he/him",
+    "category": "Clowning / Physical Theatre",
+    "actType": "Clowning / physical theatre",
+    "duration": "flexible / can adapt",
+    "based": "London",
+    "location": "London",
+    "bio": "\"Timmy Niblets\" — once the darling of showbusiness, then came the allegations (that he's not an adult man but two children in a big coat). A very silly, physical clown / character act with puppetry, props and audio. One half of double act Hot Concrete (Edinburgh Fringe, ☆☆☆☆☆ \"genius writing\"). Chortle Student Comedy Awards 2022 finalist; BBC New Comedy Awards 2021 regional finalist; Bath Comedy Festival New Act runner-up 2021. Played Latitude and Green Man. Clown-trained by Dr Brown.",
+    "tech": "Microphone (vocal); backing track played (will provide file)",
+    "accessibility": null,
+    "schedulingFlag": false,
+    "socials": [
+      {
+        "text": "@hfwhaley",
+        "url": "https://instagram.com/hfwhaley"
+      }
+    ],
+    "contactRaw": "Instagram · henry.whaley@yahoo.co.uk · 07818 040015",
+    "emails": [
+      "henry.whaley@yahoo.co.uk"
+    ],
+    "phones": [
+      "07818 040015"
+    ],
+    "media": [
+      {
+        "text": "Pics (Drive)",
+        "url": "https://drive.google.com/drive/folders/1msoBcVu6ICgRouB45KFmHyUtWD5CTBJD"
+      }
+    ],
+    "image": "henry-whaley.jpg",
+    "imageNote": null
+  },
+  {
+    "id": "j-henry",
+    "name": "J. Henry",
+    "pronouns": "he/him",
+    "category": "Variety / Multi-discipline",
+    "actType": "Variety / multi-discipline",
+    "duration": "flexible / can adapt",
+    "based": "Oxford",
+    "location": "Oxford",
+    "bio": "Queer multidisciplinary artist, writer and comedian with a \"great look\" (Alex Horne). Usually found spouting nonsense in the basements and back rooms of pubs — sometimes in front of people, sometimes by invite.",
+    "tech": "Microphone (vocal); backing track played (will provide file)",
+    "accessibility": null,
+    "schedulingFlag": false,
+    "socials": [
+      {
+        "text": "@theoneandonlyjhenry",
+        "url": "https://instagram.com/theoneandonlyjhenry"
+      }
+    ],
+    "contactRaw": "Instagram · theoneandonlyjhenry@gmail.com",
+    "emails": [
+      "theoneandonlyjhenry@gmail.com"
+    ],
+    "phones": [],
+    "media": [],
+    "image": "j-henry.jpg",
+    "imageNote": null
+  },
+  {
+    "id": "kate-and-foo",
+    "name": "Kate and Foo",
+    "pronouns": "she/her + he/him",
+    "category": "Double-act",
+    "actType": "Interactive character comedy double-act",
+    "duration": "5–10 minutes",
+    "based": "Oxford",
+    "location": "Oxford",
+    "bio": "\"Two butchers looking for love\" — perhaps amongst the audience. They talk to audience members and test compatibility; the perfect *Meat Cute* story written live in the room.",
+    "tech": "Two microphones",
+    "accessibility": null,
+    "schedulingFlag": false,
+    "socials": [
+      {
+        "text": "@foo_comedy",
+        "url": "https://instagram.com/foo_comedy"
+      },
+      {
+        "text": "@katepinchuk",
+        "url": "https://instagram.com/katepinchuk"
+      }
+    ],
+    "contactRaw": "Email · fuaadcoovadia@gmail.com",
+    "emails": [
+      "fuaadcoovadia@gmail.com"
+    ],
+    "phones": [],
+    "media": [],
+    "image": "foo.jpg",
+    "imageNote": null
+  }
+]

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Hot Rats — Performer Directory</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        ink:    "#0d0b0f",
+        panel:  "#17141c",
+        panel2: "#221d2a",
+        rouge:  "#e11d48",
+        rouge2: "#fb7185",
+        gold:   "#f4c95d",
+        muted:  "#a39bb0",
+      },
+      fontFamily: {
+        display: ['"Bebas Neue"', "sans-serif"],
+        sans: ['Inter', "sans-serif"],
+      },
+    },
+  },
+};
+</script>
+<style>
+  html { -webkit-text-size-adjust: 100%; }
+  body { background: radial-gradient(120% 80% at 50% -10%, #2a1020 0%, #0d0b0f 55%) fixed; }
+  .clamp-3 { display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
+  .clamp-2 { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .no-scrollbar::-webkit-scrollbar { display:none; }
+  .no-scrollbar { -ms-overflow-style:none; scrollbar-width:none; }
+  /* bottom sheet */
+  #sheet { transition: transform .28s cubic-bezier(.22,1,.36,1); }
+  #sheetWrap.hidden #sheet { transform: translateY(100%); }
+  #sheetWrap { transition: opacity .2s ease; }
+  .tap { min-height:44px; min-width:44px; }
+  .safe-b { padding-bottom: env(safe-area-inset-bottom); }
+</style>
+</head>
+<body class="font-sans text-white antialiased min-h-screen">
+
+<!-- Header -->
+<header class="px-4 pt-6 pb-3 max-w-5xl mx-auto">
+  <div class="flex items-end justify-between gap-3">
+    <div>
+      <h1 class="font-display text-5xl sm:text-6xl tracking-wide leading-none">
+        HOT <span class="text-rouge">RATS</span>
+      </h1>
+      <p class="text-muted text-sm mt-1 tracking-wide">Performer directory · booker view</p>
+    </div>
+    <div id="count" class="text-right text-muted text-xs leading-tight shrink-0"></div>
+  </div>
+</header>
+
+<!-- Sticky filter bar -->
+<div class="sticky top-0 z-30 bg-ink/85 backdrop-blur-md border-b border-white/5">
+  <div class="max-w-5xl mx-auto px-4 py-3 space-y-3">
+    <div class="flex gap-2">
+      <div class="relative flex-1">
+        <svg class="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="search" type="search" inputmode="search" placeholder="Search name, act, bio…"
+          class="w-full tap bg-panel border border-white/10 rounded-xl pl-9 pr-3 py-2.5 text-sm placeholder-muted focus:outline-none focus:border-rouge/70">
+      </div>
+      <select id="location" class="tap bg-panel border border-white/10 rounded-xl px-3 py-2.5 text-sm max-w-[42%] focus:outline-none focus:border-rouge/70"></select>
+    </div>
+    <div id="chips" class="flex gap-2 overflow-x-auto no-scrollbar -mx-1 px-1 pb-0.5"></div>
+  </div>
+</div>
+
+<!-- Grid -->
+<main id="grid" class="max-w-5xl mx-auto px-4 py-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></main>
+<p id="empty" class="hidden text-center text-muted py-16">No performers match those filters.</p>
+
+<footer class="max-w-5xl mx-auto px-4 py-10 text-center text-muted/60 text-xs">
+  Internal booking reference · contact details are private — do not share publicly.
+</footer>
+
+<!-- Detail bottom sheet -->
+<div id="sheetWrap" class="hidden fixed inset-0 z-50 opacity-100">
+  <div id="scrim" class="absolute inset-0 bg-black/70"></div>
+  <div id="sheet" class="absolute inset-x-0 bottom-0 max-h-[92vh] bg-panel rounded-t-3xl border-t border-white/10 overflow-y-auto safe-b sm:max-w-lg sm:mx-auto sm:inset-x-0">
+    <div class="sticky top-0 bg-panel/95 backdrop-blur px-5 pt-3 pb-2 flex justify-center">
+      <div class="w-10 h-1.5 rounded-full bg-white/20"></div>
+    </div>
+    <div id="sheetBody" class="px-5 pb-8"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
